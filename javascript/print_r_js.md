@@ -83,7 +83,7 @@ Array
 
 ## Test 2 fixing HTML tags
 
-When setting the innerHTML of an element, it will render <tag>'s By setting the second argument to true, it will replace converts those to &amp;lt; and &amp;gt;
+When setting the innerHTML of an element, it will render &lt;tag&gt;'s By setting the second argument to true, it will replace converts those to &amp;lt; and &amp;gt;
 
 ### Input
 
