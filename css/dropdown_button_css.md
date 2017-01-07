@@ -17,14 +17,11 @@ CSS based button drop down menu.
 <div class="dd_btn">
 	<div>View</div>
 	<div>
-		<div></div>
-		<div>
-			<a href="#">Detailed</a>
-			<a href="#">List</a>
-			<a href="#">Small Icons</a>
-			<a href="#">Medium Icons</a>
-			<a href="#">Large Icons</a>
-		</div>
+		<a href="#">Detailed</a>
+		<a href="#">List</a>
+		<a href="#">Small Icons</a>
+		<a href="#">Medium Icons</a>
+		<a href="#">Large Icons</a>
 	</div>
 </div>
 ```
