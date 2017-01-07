@@ -2,6 +2,14 @@
 
 Takes a javascript object and makes a string representation of it, similar to print_r in PHP.
 
+# Parameters
+
+<pre>
+Object      - Array / Object
+HTML Safe   - If true, replaces < and > with &lt; and &gt;
+Max Depth   - Recursion max depth
+</pre>
+
 # Known Issues
 
 Using this to print an HTML element due to its references to parent nodes. It causes an infinite loop and will crash the browser.

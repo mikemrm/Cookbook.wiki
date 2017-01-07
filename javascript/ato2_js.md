@@ -2,6 +2,12 @@
 
 Converts letters to numbers according to the arrangement on a phone.
 
+# Parameters
+
+<pre>
+text	- String to be converted
+</pre>
+
 # Example
 
 ## Input
