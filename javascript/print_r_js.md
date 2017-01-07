@@ -34,39 +34,6 @@ var obj = {
 ### Input
 
 ``` javascript
-print_r(obj);
-```
-
-### Output
-
-```
-Array
-(
-    [key] => this key value
-    [otherKey] => this other key value
-    [obj] => Array
-        (
-            [fkey] => First Key
-            [lkey] => Last Key
-            [t] => 
-
-        )
-
-    [myarr] => Array
-        (
-            [0] => Value 0
-            [1] => This is value 1
-            [2] => This is value 2
-        )
-
-)
-```
-
-## Test 2
-
-### Input
-
-``` javascript
 print_r(arr);
 ```
 
@@ -81,7 +48,42 @@ Array
 )
 ```
 
-## Test 1 fixing HTML tags
+## Test 2
+
+### Input
+
+``` javascript
+print_r(obj);
+```
+
+### Output
+
+```
+Array
+(
+    [key] => this key value
+    [otherKey] => this other key value
+    [obj] => Array
+        (
+            [fkey] => First Key
+            [lkey] => Last Key
+            [t] => <div class="test">
+
+        )
+
+    [myarr] => Array
+        (
+            [0] => Value 0
+            [1] => This is value 1
+            [2] => This is value 2
+        )
+
+)
+```
+
+## Test 2 fixing HTML tags
+
+When setting the innerHTML of an element, it will render <tag>'s By setting the second argument to true, it will replace converts those to &amp;lt; and &amp;gt;
 
 ### Input
 
@@ -100,7 +102,7 @@ Array
         (
             [fkey] => First Key
             [lkey] => Last Key
-            [t] => <div class="test">
+            [t] => &lt;div class="test"&gt;
         )
 
     [myarr] => Array
