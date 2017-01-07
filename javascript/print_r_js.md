@@ -1,3 +1,5 @@
+[Live Example](http://dev.mrm.land/mikemrm/Cookbook/javascript/examples/print_r.php)
+
 # Overview
 
 Takes a javascript object and makes a string representation of it, similar to print_r in PHP.

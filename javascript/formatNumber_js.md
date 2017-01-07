@@ -1,3 +1,5 @@
+[Live Example](http://dev.mrm.land/mikemrm/Cookbook/javascript/examples/formatNumber.html)
+
 # Overview
 
 Takes a string of digits and will format it.

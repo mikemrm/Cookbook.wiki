@@ -1,3 +1,5 @@
+[Live Example](http://dev.mrm.land/mikemrm/Cookbook/javascript/examples/ato2.html)
+
 # Overview
 
 Converts letters to numbers according to the arrangement on a phone.
