@@ -8,7 +8,7 @@ Takes a javascript object and makes a string representation of it, similar to pr
 
 <pre>
 Object      - Array / Object
-HTML Safe   - If true, replaces < and > with &lt; and &gt;
+HTML Safe   - If true, replaces < and > with &amp;lt; and &amp;gt;
 Max Depth   - Recursion max depth
 </pre>
 
