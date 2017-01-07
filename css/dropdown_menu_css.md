@@ -4,7 +4,7 @@
 
 Used to build a navigation menu with support for sub-menus.
 
-# Parameters
+# Additional Classes
 
 <pre>
 .nav > div > .sub		- Indicating the specified element is a sub menu.
